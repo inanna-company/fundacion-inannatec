@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Sello Institucional Monocromático 100% Negro para Sello de Goma, Grabado Láser o Bordado -->
+  <g fill="#000000">
+    <circle cx="256" cy="256" r="240" fill="none" stroke="#000000" stroke-width="10"/>
+    <circle cx="256" cy="256" r="224" fill="none" stroke="#000000" stroke-width="3"/>
+
+    <!-- Monograma IN + arcos abiertos comunitarios -->
+    <g transform="translate(38, -6) scale(0.85)">
+      <path d="M 358 106 A 168 168 0 0 0 128 360" fill="none" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 158 386 A 168 168 0 0 0 386 142" fill="none" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="164" cy="144" r="21"/>
+      <polygon points="142,184 186,228 186,356 142,356"/>
+      <polygon points="200,242 244,286 244,356 200,356"/>
+      <polygon points="174,184 228,184 326,282 326,184 370,184 370,356 328,356 174,212"/>
+    </g>
+
+    <text x="256" y="382" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-weight="800" font-size="29" letter-spacing="2.5">FUNDACIÓN INANNATEC</text>
+    <text x="256" y="410" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-weight="600" font-size="16" letter-spacing="2">DESARROLLO Y COMUNIDAD</text>
+    <text x="256" y="434" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-weight="500" font-size="13" letter-spacing="1.5">RÍO CUARTO • CÓRDOBA</text>
+  </g>
+</svg>
